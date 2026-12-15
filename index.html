@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <title>munbong</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100..900&display=swap" rel="stylesheet">
+    <style>
+        * {
+        font-family: 'Noto Sans KR';
+        font-weight: 350;
+        }
+
+        #logotext {
+        position: absolute;
+        font-size: 15pt;
+        color: black;
+        white-space: nowrap;
+        }
+            #logotext:hover {
+            text-decoration: underline;
+            text-underline-offset: 4px;
+            }
+    </style>
+</head>
+
+<body>
+  <a href="02_living_room.html"><div id="logotext">...종일 돌아다니면서 한 것들</div></a>
+
+  <script>
+    const text = document.getElementById("logotext");
+    let x = Math.random() * Math.max(0, window.innerWidth - text.offsetWidth - 50);
+    let y = Math.random() * Math.max(0, window.innerHeight - text.offsetHeight - 50);
+    const speed = 15 * Math.SQRT2;
+    const angle = (20 + Math.random() * 50) * Math.PI / 180;
+    let dx = Math.cos(angle) * speed * (Math.random() < 0.5 ? -1 : 1);
+    let dy = Math.sin(angle) * speed * (Math.random() < 0.5 ? -1 : 1);
+    let last = null;
+    function animate(now) {
+      if (last === null) last = now;
+      const dt = Math.min((now - last) / 1000, 0.1);
+      last = now;
+      const maxX = Math.max(0, window.innerWidth - text.offsetWidth);
+      const maxY = Math.max(0, window.innerHeight - text.offsetHeight);
+      x += dx * dt;
+      y += dy * dt;
+      if (x <= 0) { x = 0; dx = Math.abs(dx); }
+      if (x >= maxX) { x = maxX; dx = -Math.abs(dx); }
+      if (y <= 0) { y = 0; dy = Math.abs(dy); }
+      if (y >= maxY) { y = maxY; dy = -Math.abs(dy); }
+      text.style.left = x + "px";
+      text.style.top = y + "px";
+      requestAnimationFrame(animate);
+    }
+    animate(performance.now());
+  </script>
+
+</body>
+
+</html>

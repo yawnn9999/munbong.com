@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <title>munbong</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100..900&display=swap" rel="stylesheet">
+    <style>
+        * {
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'Noto Sans KR';
+        }
+
+        #list,
+        #list2 {
+        font-weight: 350;
+        line-height: 160%;
+        }
+            #list {
+            font-size: 13pt;
+            margin: 20px;
+            }
+            #list2 {
+            font-size: 11pt;
+            text-align: center;
+            margin-bottom: 20px;
+            }
+
+        .pair{
+        display: flex;
+        justify-content:space-between;
+        }
+            .cell {
+            width: 47%;
+            }
+            .content{
+            display: inline-block;
+            border-bottom: 1.2px dashed black;
+            padding:10px;
+            }
+                .left .content {
+                text-align: right;
+                float: right;
+                }
+                .right .content {
+                text-align: left;
+                float: left;
+                }
+                  @media screen and (max-width: 500px) {
+                    .pair {
+                    flex-direction: column;
+                    align-items: center;
+                    }
+                    .cell {
+                    width: 90%;
+                    padding-top: 10px;
+                    padding-bottom: 10px;
+                    }
+                  }
+            .text {
+            word-break: keep-all;
+            font-size: 11pt;
+            font-weight: 450;
+            line-height: 1.5;
+            }
+                .info{
+                font-size: 10pt;
+                font-weight: 350;
+                }
+                a {
+                color: black;
+                text-decoration: none;
+                }
+                    a:hover{
+                    text-decoration: underline;
+                    text-underline-offset: 4px;
+                    }
+      
+      #walkingman {
+        position: fixed;
+        z-index: 1;
+        display: inline-block;
+        }
+          #walkingman img {
+          width: 20px;
+          height: auto;
+          display: block;
+          }
+          #walkingman::after {
+          content: "?";
+          position: absolute;
+          left: 110%;
+          top: 0;
+          background-color: rgba(80, 78, 78, 0.7);
+          color: white;
+          padding: 6px 10px;
+          border-radius: 4px;
+          font-size: 12px;
+          white-space: nowrap;
+          opacity: 0;
+          pointer-events: none;
+          transition: opacity 0.3s;
+          }
+          #walkingman:hover::after {
+          opacity: 1;
+          }
+    </style>
+</head>
+
+<body>
+      <div>
+          <div id="list">전부 내가 마을에서 본 것이다. 지금 우리는 그 마을에서 만났다.</div>
+          <div id="list2">그 마을<br>↓</div>
+      </div>
+
+  <div class="pair">
+      <div class="cell left">
+        <div class="content">
+          <div class="text"><a href="content/03-1_240615/03-1_240615.html">모든 이야기가 환영받는 엔트로피의 세계를 향해</a><br><span class="info"><a href="https://www.leeumhoam.org/leeum/exhibition/58?params=Y">__김범, 《김범: 바위가 되는 법》</a></span></div>
+        </div>
+      </div>
+      <div class="cell right">
+        <div class="content">
+          <div class="text"><a href="content/03-2_241104/03-2_241104.html">주문을 외워 빛을 만들고, 나는</a><br><span class="info"><a href="https://www.mmca.go.kr/exhibitions/exhibitionsDetail.do?exhFlag=3&exhId=202403060001752">__양정욱, 《올해의 작가상 2024》</a></span></div>
+          </div>
+      </div>
+  </div>
+
+    <div class="pair">
+      <div class="cell left">
+        <div class="content">
+          <div class="text"><a href="content/03-3_250206/03-3_250206.html">아까부터 저기서 노래를 부르고 있는 사람</a><br><span class="info"><a href="https://www.mot-art-museum.jp/en/exhibitions/mot-annual-2024/">__우스이 료헤이, 시미즈 유키, 《MOT ANNUAL 2024 on the imagined terrain》</a></span>
+          </div>
+        </div>
+      </div>
+      <div class="cell right">
+        <div class="content">
+          <div class="text"><a href="content/03-4_250307/03-4_250307.html">새를 부르는 손짓</a><br><span class="info"><a href="https://yujakim.com">__김유자</a></span></div>
+        </div>
+      </div>
+  </div>
+
+  <div class="pair">
+      <div class="cell left">
+        <div class="content">
+          <div class="text"><a href="content/03-5_250929/03-5_250929.html">감은 눈의 어둠에서 드러나는 손</a><br><span class="info"><a href="https://www.arariogallery.com/ko/exhibitions/363-solo-exhibition/">__이진주, 《이진주: 불연속연속》</a></span></div>
+        </div>
+      </div>
+      <div class="cell right">
+        <div class="content">
+          <div class="text"><a href="content/03-6_260104/03-6_260104.html">가진 이미지를 모두 찬탈당하면, 왕관을 쓴 나의 셀피는 어떻게 되지?</a><br><span class="info"><a href="https://artsonje.org/exhibition/아드리안-비야르-로하스-적군의-언어/">__아드리안 비야르 로하스, 《아드리안 비야르 로하스: 적군의 언어》</a></span></div>
+        </div>
+      </div>
+  </div>
+
+  <div class="pair">
+      <div class="cell left">
+        <div class="content">
+          <div class="text"><a href="content/03-7_260611/03-7_260611.html">앙시도 그리기; Drawing the RCP</a><br><span class="info"><a href="https://barakatcontemporary.com/ko/exhibitions/46-99/">__니키타 게일, 《99개의 꿈》</a></span></div>
+        </div>
+      </div>
+      <div class="cell right">
+        <div class="content">
+          <div class="text"><a href="content/03-8_261201/03-8_261201.html">신화적 선로를 탈선하는 회화의 당돌한 맥거핀들</a><br><span class="info">__영화 〈호프〉(2026)와 <a href="https://www.gallery2.co.kr/ko/artists/12-hyunsun-jeon/overview/">전현선</a></span></div>
+        </div>
+      </div>
+   </div>
+
+
+  <div id="walkingman"><img src="man/walkingman.png" alt="?"></div>
+
+  <script>
+    const man = document.getElementById("walkingman");
+    let x = Math.random() * Math.max(0, window.innerWidth - 50);
+    let y = Math.random() * Math.max(0, window.innerHeight - 50);
+    const speed = 15 * Math.SQRT2;
+    const angle = (20 + Math.random() * 50) * Math.PI / 180;
+    let dx = Math.cos(angle) * speed * (Math.random() < 0.5 ? -1 : 1);
+    let dy = Math.sin(angle) * speed * (Math.random() < 0.5 ? -1 : 1);
+    let last = null;
+    function animate(now) {
+      if (last === null) last = now;
+      const dt = Math.min((now - last) / 1000, 0.1);
+      last = now;
+      const maxX = Math.max(0, window.innerWidth - man.offsetWidth);
+      const maxY = Math.max(0, window.innerHeight - man.offsetHeight);
+      x += dx * dt;
+      y += dy * dt;
+      if (x <= 0) { x = 0; dx = Math.abs(dx); }
+      if (x >= maxX) { x = maxX; dx = -Math.abs(dx); }
+      if (y <= 0) { y = 0; dy = Math.abs(dy); }
+      if (y >= maxY) { y = maxY; dy = -Math.abs(dy); }
+      man.style.left = x + "px";
+      man.style.top = y + "px";
+      requestAnimationFrame(animate);
+    }
+    animate(performance.now());
+  </script>
+
+</body>
+</html>
